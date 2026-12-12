@@ -1,4 +1,4 @@
-| Placeholder | Пример |
+| Placeholder | Example |
 |-|-|
 | `%itemcomponent_<slot>:<component>%` | `%itemcomponent_weapon.mainhand:item_name%` |
 | `%itemcomponent_<slot>:<component>:<value>%` | |
