@@ -1,2 +1,4 @@
-- `%itemcomponent_<slot>:<component>%`
-- `%itemcomponent_<slot>:<component>:<value>%`
+| Placeholder | Пример |
+|-|-|
+| `%itemcomponent_<slot>:<component>%` | `%itemcomponent_weapon.mainhand:item_name%` |
+| `%itemcomponent_<slot>:<component>:<value>%` | |
