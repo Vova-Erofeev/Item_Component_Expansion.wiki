@@ -1,1 +1,2 @@
-.
+- %itemcomponent_<slot>:<component>%
+- %itemcomponent_<slot>:<component>:<value>%
