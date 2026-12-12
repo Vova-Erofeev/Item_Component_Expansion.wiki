@@ -4,7 +4,7 @@
 | `%itemcomponent_<slot>:<component>:<value>%` | |
 
 ## Специальные
-| Компонент | Placeholder |
+| Component | Placeholder |
 |-|-|
 | `custom_name` | `%itemcomponent_<slot>:custom_name:plain%`, `%itemcomponent_<slot>:custom_name:minimessage%` |
 | `item_name` | `%itemcomponent_<slot>:item_name:plain%`, `%itemcomponent_<slot>:item_name:minimessage%`|
