@@ -3,6 +3,7 @@
 | `consumable` | `animation`, `consume_seconds`, `has_consume_particles`, ~`on_consume_effects`~, `sound` |
 | `custom_model_data` | `colors`, `flags`, `floats`, `strings` |
 | `damage` | |
+| `dyed_color` | |
 | `enchantment_glint_override` | |
 | `equippable` | `allowed_entities`, `asset_id`, `camera_overlay`, `can_be_sheared`, `damage_on_hurt`, `dispensable`, `equip_on_interact`, `equip_sound`, `shearing_sound`, `slot`, `swappable` |
 | `food` | `can_always_eat`, `nutrition`, `saturation` |
