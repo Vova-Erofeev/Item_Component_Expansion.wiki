@@ -1,6 +1,6 @@
 | | Slot |
 |-|-|
-| Armor | `armor.body`, `armor.chest`, `armor.feet`, `armor.head`, `armor.legs` |
+| Armor | `armor.chest` (`chest`), `armor.feet` (`feet`), `armor.head` (`head`), `armor.legs` (`legs`) |
 | Hotbar | `hotbar.0` - `hotbar.8` |
 | Inventory | `inventory.0` - `inventory.26` |
-| Hands | `weapon.mainhand`, `weapon.offhand` |
+| Hands | `weapon.mainhand` (`mainhand`), `weapon.offhand` (`offhand`) |
