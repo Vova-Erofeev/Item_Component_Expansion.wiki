@@ -1,6 +1,6 @@
 | Component | Value |
 |-|-|
-| `consumable` | `animation`, `consume_seconds`, `has_consume_particles`, ~`on_consume_effects`~, `sound` |
+| `consumable` | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound` |
 | `custom_model_data` | `colors`, `flags`, `floats`, `strings` |
 | `damage` | |
 | `dyed_color` | |
