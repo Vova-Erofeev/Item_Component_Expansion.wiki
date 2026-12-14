@@ -7,6 +7,7 @@
 | Компонент | Placeholder | Результат |
 |-|-|-|
 | `custom_name` | `%itemcomponent_<slot>:custom_name:plain%` <br> `%itemcomponent_<slot>:custom_name:minimessage%` | `Dirt` <br> `<blue>Dirt` |
+| `dyed_color` | `%itemcomponent_<slot>:dyed_color:hex%` <br> `%itemcomponent_<slot>:dyed_color:rgb%` | |
 | `item_name` | `%itemcomponent_<slot>:item_name:plain%` <br> `%itemcomponent_<slot>:item_name:minimessage%`| `Dirt` <br> `<blue>Dirt` |
 | `lore` | `%itemcomponent_<slot>:lore:<number>%` <br> `%itemcomponent_<slot>:lore:plain%`, `%itemcomponent_<slot>:lore:plain.<number>%`, <br> `%itemcomponent_<slot>:lore:minimessage%`, `%itemcomponent_<slot>:lore:minimessage.<number>%` | 1 <br> 1 <br> 1 |
 
