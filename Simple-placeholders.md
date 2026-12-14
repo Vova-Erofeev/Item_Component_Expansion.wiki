@@ -13,5 +13,5 @@
 ## Числовые
 | Component | Placeholder |  Result (example) |
 |-|-|-|
-| `consumable/` <br> `on_consume_effects` | `%itemcomponent_<slot>:consumable:on_consume_effects.count%` | Количество строчек |
-| `lore` | `%itemcomponent_<slot>:lore:count%` / `%itemcomponent_<slot>:lore:size%` | Показывает количество строчек |
+| `consumable/` <br> `on_consume_effects` | `%itemcomponent_<slot>:consumable:on_consume_effects.count%` | Количество строк |
+| `lore` | `%itemcomponent_<slot>:lore:count%` / `%itemcomponent_<slot>:lore:size%` | Показывает количество строк |
