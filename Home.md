@@ -1,1 +1,2 @@
-Welcome to the ItemComponent wiki!
+> [!WARNING]
+> Проект пишется с использованием **ИИ**
