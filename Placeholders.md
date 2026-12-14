@@ -13,4 +13,4 @@
 ## Числовые
 | Компонент | Placeholder | Описание |
 |-|-|-|
-| `lore` | `%itemcomponent_<slot>:lore:count%` / `%itemcomponent_<slot>:lore:size%` | Показывает количество строк |
+| `lore` | `%itemcomponent_<slot>:lore:count%` | Показывает количество строк |
