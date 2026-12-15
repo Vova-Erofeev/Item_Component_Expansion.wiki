@@ -3,7 +3,6 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `food` | `can_always_eat`, `nutrition`, `saturation` |
 | `glider` | |
 | `item_model` | |
 | `item_name` | |
