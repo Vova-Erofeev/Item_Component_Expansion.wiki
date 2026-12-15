@@ -25,6 +25,6 @@
 ## Сложные компоненты
 | Component | Value |
 |-|-|
-| [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `id`, `operation`, `type`, `slot` |
+| [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot` |
 
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
