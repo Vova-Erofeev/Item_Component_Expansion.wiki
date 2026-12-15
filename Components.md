@@ -1,6 +1,6 @@
 For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
 
-## Simple components
+# Simple components
 | Component | Value |
 |-|-|
 | [custom_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Name.md) | |
@@ -12,7 +12,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [stored_enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Stored_Enchantments.md) | |
 | [trim](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Trim.md) | `material`, `pattern` |
 
-## Hard components
+# Hard components
 | Component | Value |
 |-|-|
 | [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot` |
