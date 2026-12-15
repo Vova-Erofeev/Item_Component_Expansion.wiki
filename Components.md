@@ -1,4 +1,4 @@
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
 
 ## Simple components
 | Component | Value |
