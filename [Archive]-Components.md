@@ -3,7 +3,6 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `damage` | |
 | `dyed_color` | |
 | `enchantment_glint_override` | |
 | `equippable` | `allowed_entities`, `asset_id`, `camera_overlay`, `can_be_sheared`, `damage_on_hurt`, `dispensable`, `equip_on_interact`, `equip_sound`, `shearing_sound`, `slot`, `swappable` |
