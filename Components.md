@@ -1,3 +1,4 @@
+## Простые компоненты
 | Component | Value |
 |-|-|
 | `consumable` | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound` |
@@ -20,5 +21,10 @@
 | `unbreakable` | |
 | `use_cooldown` | `cooldown_group`, `seconds` |
 | `weapon` | `disable_blocking_for_seconds`, `item_damage_per_attack` |
+
+## Сложные компоненты
+| Component | Value |
+|-|-|
+| [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `id`, `operation`, `type`, `slot` |
 
 Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
