@@ -1,3 +1,5 @@
+Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
+
 ## Простые компоненты
 | Component | Value |
 |-|-|
@@ -26,5 +28,3 @@
 |-|-|
 | [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot` |
 | [consumable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Consumable.md) | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound` |
-
-Подробнее см. на [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
