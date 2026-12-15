@@ -22,6 +22,12 @@
 | `use_cooldown` | `cooldown_group`, `seconds` |
 | `weapon` | `disable_blocking_for_seconds`, `item_damage_per_attack` |
 
+# Нововведения
+## Простые компоненты
+| Component | Value |
+|-|-|
+| [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot` |
+
 ## Сложные компоненты
 | Component | Value |
 |-|-|
