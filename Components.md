@@ -18,4 +18,4 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot` |
 | [consumable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Consumable.md) | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound` |
 | [custom_model_data](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Model_Data.md) | `colors`, `flags`, `floats`, `strings` |
-| [equippable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Equippable.md) | |
+| [equippable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Equippable.md) | `allowed_entities`, `asset_id`, `camera_overlay`, `can_be_sheared`, `damage_on_hurt`, `dispensable`, `equip_on_interact`, `equip_sound`, `shearing_sound`, `slot`, `swappable` |
