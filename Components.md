@@ -6,6 +6,7 @@
 | [enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantments.md) | |
 | [profile](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Profile.md) | |
 | [stored_enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Stored_Enchantments.md) | |
+| [trim](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Trim.md) | `material`, `pattern` |
 
 ## Hard components
 | Component | Value |
