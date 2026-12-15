@@ -3,7 +3,6 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `custom_model_data` | `colors`, `flags`, `floats`, `strings` |
 | `damage` | |
 | `dyed_color` | |
 | `enchantment_glint_override` | |
@@ -28,3 +27,4 @@
 |-|-|
 | [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot` |
 | [consumable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Consumable.md) | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound` |
+| [custom_model_data](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Model_Data.md) | `colors`, `flags`, `floats`, `strings` |
