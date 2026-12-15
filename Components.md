@@ -3,6 +3,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 ## Simple components
 | Component | Value |
 |-|-|
+| [custom_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Name.md) | |
 | [enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantments.md) | |
 | [profile](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Profile.md) | |
 | [stored_enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Stored_Enchantments.md) | |
