@@ -6,6 +6,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [custom_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Name.md) | |
 | [damage](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Damage.md) | |
 | [dyed_color](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Dyed_Color.md) | |
+| [enchantment_glint_override](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantment_Glint_Override.md) | |
 | [enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantments.md) | |
 | [profile](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Profile.md) | |
 | [stored_enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Stored_Enchantments.md) | |
