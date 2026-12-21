@@ -5,6 +5,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 |-|-|
 | [max_damage](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Max_Damage.md) |
 | [max_stack_size](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Max_Stack_Size.md) |
+| [enchantment_glint_override](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantment_Glint_Override.md) |
 
 # Easy components
 | Component | Value
@@ -17,7 +18,6 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | Component | Value
 |-|-|
 | [custom_model_data](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Model_Data.md) | `colors`, `flags`, `floats`, `strings`
-| [enchantment_glint_override](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantment_Glint_Override.md) |
 | [enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantments.md) |
 | [food](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Food.md) | `can_always_eat`, `nutrition`, `saturation`
 | [glider](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Glider.md) |
