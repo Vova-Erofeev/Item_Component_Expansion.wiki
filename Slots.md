@@ -1,8 +1,8 @@
 For more details, see the [Minecraft Wiki](https://minecraft.wiki/w/Slot/#Command_argument)
 
-| | Slot |
+| | Slot
 |-|-|
-| Armor | `armor.chest` (`chest`), `armor.feet` (`feet`), `armor.head` (`head`), `armor.legs` (`legs`) |
-| Hotbar | `hotbar.0` - `hotbar.8` |
-| Inventory | `inventory.0` - `inventory.26` |
-| Hands | `weapon.mainhand` (`mainhand`), `weapon.offhand` (`offhand`) |
+| Armor | `armor.chest`, `armor.feet`, `armor.head`, `armor.legs` <br><br> `chest`, `feet`, `head`, `legs`
+| Hotbar | `hotbar.0` - `hotbar.8`
+| Inventory | `inventory.0` - `inventory.26`
+| Hands | `weapon.mainhand`, `weapon.offhand` <br><br> `mainhand`, `offhand`
