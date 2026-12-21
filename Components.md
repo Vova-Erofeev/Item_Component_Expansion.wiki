@@ -1,6 +1,11 @@
 For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
 
-# Simple components
+# Easy components
+| Component | Value
+|-|-|
+| [max_damage](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Max_Damage.md) |
+
+# Normal components
 | Component | Value
 |-|-|
 | [custom_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Name.md) |
