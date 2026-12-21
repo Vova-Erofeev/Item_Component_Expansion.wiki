@@ -17,6 +17,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [dyed_color](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Dyed_Color.md)
 | [food](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Food.md) | `can_always_eat`, `nutrition`, `saturation`
 | [item_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Item_Name.md)
+| [profile](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Profile.md)
 
 # Normal components
 | Component | Value
@@ -27,7 +28,6 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [lore](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Lore.md) |
 | [potion_contents](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Potion_Contents.md) |
 | | |
-| [profile](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Profile.md) |
 | [stored_enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Stored_Enchantments.md) |
 | [trim](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Trim.md) | `material`, `pattern`
 
