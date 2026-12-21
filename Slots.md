@@ -1,4 +1,4 @@
-https://minecraft.wiki/w/Slot/#Command_argument
+For more details, see the [Minecraft Wiki](https://minecraft.wiki/w/Slot/#Command_argument)
 
 | | Slot |
 |-|-|
