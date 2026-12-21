@@ -1,4 +1,4 @@
-For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format)
+For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#List_of_components)
 
 # Easy components
 | Component | Value
