@@ -1,3 +1,5 @@
+https://minecraft.wiki/w/Slot/#Command_argument
+
 | | Slot |
 |-|-|
 | Armor | `armor.chest` (`chest`), `armor.feet` (`feet`), `armor.head` (`head`), `armor.legs` (`legs`) |
