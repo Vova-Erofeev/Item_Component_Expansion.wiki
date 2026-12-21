@@ -3,7 +3,6 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `item_model` | |
 | `item_name` | |
 | `lore` | |
 | `max_damage` | |
