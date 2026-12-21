@@ -25,6 +25,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantments.md) |
 | [equippable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Equippable.md) | `allowed_entities`, `asset_id`, `camera_overlay`, `can_be_sheared`, `damage_on_hurt`, `dispensable`, `equip_on_interact`, `equip_sound`, `shearing_sound`, `slot`, `swappable`
 | [lore](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Lore.md) |
+| [potion_contents](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Potion_Contents.md) |
 | | |
 | [profile](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Profile.md) |
 | [stored_enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Stored_Enchantments.md) |
