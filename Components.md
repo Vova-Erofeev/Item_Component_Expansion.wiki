@@ -3,9 +3,9 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 # Simple components
 | Component | Value
 |-|-|
+| [enchantment_glint_override](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantment_Glint_Override.md) |
 | [max_damage](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Max_Damage.md) |
 | [max_stack_size](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Max_Stack_Size.md) |
-| [enchantment_glint_override](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantment_Glint_Override.md) |
 
 # Easy components
 | Component | Value
