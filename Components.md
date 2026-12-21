@@ -1,7 +1,7 @@
 For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_format#List_of_components)
 
 # Simple components
-| Component | Value
+| Component | Value |
 |-|-|
 | [enchantment_glint_override](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantment_Glint_Override.md)
 | [glider](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Glider.md)
@@ -11,7 +11,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [rarity](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Rarity.md) |
 
 # Easy components
-| Component | Value
+| Component | Value |
 |-|-|
 | [custom_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Name.md)
 | [damage](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Damage.md)
