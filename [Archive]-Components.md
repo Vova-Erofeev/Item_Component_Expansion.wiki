@@ -3,7 +3,6 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `glider` | |
 | `item_model` | |
 | `item_name` | |
 | `lore` | |
