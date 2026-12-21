@@ -8,7 +8,6 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [dyed_color](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Dyed_Color.md) |
 | [enchantment_glint_override](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantment_Glint_Override.md) |
 | [enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Enchantments.md) |
-| [equippable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Equippable.md) | `allowed_entities`, `asset_id`, `camera_overlay`, `can_be_sheared`, `damage_on_hurt`, `dispensable`, `equip_on_interact`, `equip_sound`, `shearing_sound`, `slot`, `swappable`
 | [food](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Food.md) | `can_always_eat`, `nutrition`, `saturation`
 | [glider](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Glider.md) |
 | [profile](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Profile.md) |
@@ -21,3 +20,4 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot`
 | [consumable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Consumable.md) | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound`
 | [custom_model_data](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Model_Data.md) | `colors`, `flags`, `floats`, `strings`
+| [equippable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Equippable.md) | `allowed_entities`, `asset_id`, `camera_overlay`, `can_be_sheared`, `damage_on_hurt`, `dispensable`, `equip_on_interact`, `equip_sound`, `shearing_sound`, `slot`, `swappable`
