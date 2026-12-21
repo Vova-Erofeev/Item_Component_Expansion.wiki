@@ -3,7 +3,6 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `repair_cost` | |
 | `tool` | `can_destroy_blocks_in_creative`, `damage_per_block`, `default_mining_speed`, ~`rules`~ |
 | `tooltip_display` | `hidden_components`, `hide_tooltip`, `split_lines`|
 | `unbreakable` | |
