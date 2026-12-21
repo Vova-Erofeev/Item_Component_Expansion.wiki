@@ -23,4 +23,5 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [rarity](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Rarity.md)
 | [repair_cost](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Repair_Cost.md)
 | [stored_enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Stored_Enchantments.md)
+| [tool](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Tool.md)
 | [trim](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Trim.md) | `material`, `pattern`
