@@ -2,13 +2,3 @@
 |-|-|
 | `%itemcomponent_<slot>:<component>%` | `%itemcomponent_weapon.mainhand:item_name%` |
 | `%itemcomponent_<slot>:<component>:<value>%` | `%itemcomponent_armor.head:equippable:slot%` |
-
-## Специальные
-| Компонент | Placeholder | Результат |
-|-|-|-|
-| `lore` | `%itemcomponent_<slot>:lore:<number>%` <br> `%itemcomponent_<slot>:lore:plain%`, `%itemcomponent_<slot>:lore:plain.<number>%`, <br> `%itemcomponent_<slot>:lore:minimessage%`, `%itemcomponent_<slot>:lore:minimessage.<number>%` | 1 <br> 1 <br> 1 |
-
-## Числовые
-| Компонент | Placeholder | Описание |
-|-|-|-|
-| `lore` | `%itemcomponent_<slot>:lore:count%` | Показывает количество строк |
