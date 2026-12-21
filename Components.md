@@ -11,6 +11,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [food](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Food.md) | `can_always_eat`, `nutrition`, `saturation`
 | [glider](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Glider.md) |
 | [item_model](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Item_Model.md) |
+| [item_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Item_Name.md) |
 | [profile](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Profile.md) |
 | [stored_enchantments](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Stored_Enchantments.md) |
 | [trim](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Trim.md) | `material`, `pattern`
