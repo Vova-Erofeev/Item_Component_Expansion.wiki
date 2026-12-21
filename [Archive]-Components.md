@@ -3,7 +3,6 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `max_stack_size` | |
 | `rarity` | |
 | `repair_cost` | |
 | `tool` | `can_destroy_blocks_in_creative`, `damage_per_block`, `default_mining_speed`, ~`rules`~ |
