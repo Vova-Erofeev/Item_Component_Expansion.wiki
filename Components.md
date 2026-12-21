@@ -8,6 +8,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [item_model](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Item_Model.md)
 | [max_damage](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Max_Damage.md)
 | [max_stack_size](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Max_Stack_Size.md)
+| [rarity](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Rarity.md) |
 
 # Easy components
 | Component | Value
