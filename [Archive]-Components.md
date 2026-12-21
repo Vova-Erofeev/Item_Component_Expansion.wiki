@@ -3,7 +3,6 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `max_damage` | |
 | `max_stack_size` | |
 | `rarity` | |
 | `repair_cost` | |
