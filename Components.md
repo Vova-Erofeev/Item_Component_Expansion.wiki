@@ -14,6 +14,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [equippable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Equippable.md) | `allowed_entities`, `asset_id`, `camera_overlay`, `can_be_sheared`, `damage_on_hurt`, `dispensable`, `equip_on_interact`, `equip_sound`, `shearing_sound`, `slot`, `swappable`
 | [food](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Food.md) | `can_always_eat`, `nutrition`, `saturation`
 | [glider](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Glider.md)
+| [interact_animation](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Interact_Animation.md) | `duration`, `type`
 | [item_model](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Item_Model.md)
 | [item_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Item_Name.md)
 | [lore](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Lore.md)
