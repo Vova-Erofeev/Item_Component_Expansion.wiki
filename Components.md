@@ -28,4 +28,4 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [trim](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Trim.md) | `material`, `pattern`
 | [unbreakable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Unbreakable.md)
 | [use_cooldown](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Use_Cooldown.md) | `cooldown_group`, `seconds`
-| [weapon]([use_cooldown](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Weapon.md) | `disable_blocking_for_seconds`, `item_damage_per_attack`
+| [weapon](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Weapon.md) | `disable_blocking_for_seconds`, `item_damage_per_attack`
