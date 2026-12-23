@@ -3,6 +3,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | Component | Value |
 |-|-|
 | [attack_animation](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attack_Animation.md) | `duration`, `type`
+| [attack_range](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attack_Range.md) | `hitbox_margin`, `max_creative_reach`, `max_reach`, `min_creative_reach`, `min_reach`, `mob_factor`
 | [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot`
 | [consumable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Consumable.md) | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound`
 | [custom_model_data](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Model_Data.md) | `colors`, `flags`, `floats`, `strings`
