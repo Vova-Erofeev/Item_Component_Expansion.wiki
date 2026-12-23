@@ -3,6 +3,5 @@
 ## Простые компоненты
 | Component | Value |
 |-|-|
-| `use_cooldown` | `cooldown_group`, `seconds` |
-| `weapon` | `disable_blocking_for_seconds`, `item_damage_per_attack` |
+
 
