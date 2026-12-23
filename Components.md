@@ -26,3 +26,4 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [tool](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Tool.md) | `can_destroy_blocks_in_creative`, `damage_per_block`, `default_mining_speed`, `rules`
 | [tooltip_display](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Tooltip_Style.md) |
 | [trim](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Trim.md) | `material`, `pattern`
+| [unbreakable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Unbreakable.md) |
