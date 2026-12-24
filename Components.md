@@ -9,6 +9,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [block_state](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Block_State.md)
 | [blocks_attacks](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Blocks_Attacks.md) | `block_delay_seconds`, `block_sound`, `bypassed_by`, `disable_cooldown_scale`, `disable_sound`, `item_damage`, `damage_reductions`
 | [break_sound](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Break_Sound.md)
+| [bundle_contents](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Bundle_Contents.md)
 | [consumable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Consumable.md) | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound`
 | [custom_model_data](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Model_Data.md) | `colors`, `flags`, `floats`, `strings`
 | [custom_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Name.md)
