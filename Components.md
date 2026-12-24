@@ -6,8 +6,8 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [attack_range](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attack_Range.md) | `hitbox_margin`, `max_creative_reach`, `max_reach`, `min_creative_reach`, `min_reach`, `mob_factor`
 | [attribute_modifiers](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Attribute_Modifiers.md) | `amount`, `display`, `id`, `operation`, `type`, `slot`
 | [banner_patterns](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Banner_Patterns.md) | `color`, `pattern`
-| [blocks_attacks](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Blocks_Attacks.md) | `block_delay_seconds`, `block_sound`, `bypassed_by`, `disable_cooldown_scale`, `disable_sound`, `item_damage`, `damage_reductions`
 | [block_state](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Block_State.md)
+| [blocks_attacks](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Blocks_Attacks.md) | `block_delay_seconds`, `block_sound`, `bypassed_by`, `disable_cooldown_scale`, `disable_sound`, `item_damage`, `damage_reductions`
 | [consumable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Consumable.md) | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound`
 | [custom_model_data](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Model_Data.md) | `colors`, `flags`, `floats`, `strings`
 | [custom_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Name.md)
