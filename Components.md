@@ -11,6 +11,7 @@ For more details, see [Minecraft Wiki](https://minecraft.wiki/w/Data_component_f
 | [break_sound](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Break_Sound.md)
 | [bundle_contents](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Bundle_Contents.md)
 | [can_break](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Can_Break.md) | `blocks`
+| [can_place_on](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Can_Place_On.md) | `blocks`
 | [consumable](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Consumable.md) | `animation`, `consume_seconds`, `has_consume_particles`, `on_consume_effects`, `sound`
 | [custom_model_data](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Model_Data.md) | `colors`, `flags`, `floats`, `strings`
 | [custom_name](https://github.com/Vova-Erofeev/Item_Component_Expansion/blob/main/repository/components/Custom_Name.md)
